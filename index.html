@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Abdullah - Machine Learning Engineer</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts for a modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container"> <!-- Added container to nav -->
+            <div class="logo">Muhammad Abdullah</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content"> <!-- Added container here -->
+            <h1>Hi, I'm Muhammad Abdullah</h1>
+            <p>Machine Learning Enthusiast | Computer Science Graduate</p>
+            <div class="social-links">
+                <a href="mailto:muhammadabdullahmb9@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://linkedin.com/in/muhammad-abdullah-006407239" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/M-Abdullah368" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+        <div class="hero-image">
+            <!-- Apni photo ka path yahan dalein: -->
+            <img src="Profile.jpg" alt="Muhammad Abdullah" onerror="this.src='https://ui-avatars.com/api/?name=Muhammad+Abdullah&size=380&background=74b9ff&color=fff&bold=true&font-size=0.4'">
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>I am Muhammad Abdullah, a passionate Computer Science graduate from NUML University (2024), specializing in Machine Learning with a minor in Data Science. My objective is to secure a challenging role in Machine Learning where I can apply my skills in Python, Data Science, and ML to contribute to innovative projects.</p>
+                <p>With hands-on experience in developing predictive models, implementing anomaly detection, and refining data processing techniques, I am eager to leverage technology to solve real-world problems.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="bg-white">
+        <div class="container">
+            <h2>Skills & Abilities</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Technical Skills</h3>
+                    <ul>
+                        <li>Python, C Programming</li>
+                        <li>Machine Learning</li>
+                        <li>Data Analysis</li>
+                        <li>Web Development</li>
+                        <li>MATLAB</li>
+                        <li>MS Office</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Professional Skills</h3>
+                    <ul>
+                        <li>Data Entry</li>
+                        <!-- Removed: <li>Administration</li> -->
+                        <!-- Removed: <li>Communication</li> -->
+                        <li>Problem Solving</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="https://raw.githubusercontent.com/M-Abdullah368/crash-detection-app/main/thumbnail.png" 
+                         alt="Crash Detection" 
+                         class="project-img"
+                         onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=220&ixid=MnwxfDB8MXxyYW5kb218fGNhcnxlbnwwfHx8fDE2NzcyMzUzNTg&ixlib=rb-4.0.3&q=80&w=400'">
+                    <div class="project-content">
+                        <h3>Crash Detection App</h3>
+                        <p>Developed a Convolutional Auto Encoder (CAE) using MATLAB for anomaly detection with convolutional layers.</p>
+                        <a href="https://github.com/M-Abdullah368/crash-detection-app" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="https://raw.githubusercontent.com/M-Abdullah368/P-10-HousePricePrediction/main/thumbnail.png" 
+                         alt="House Price" 
+                         class="project-img"
+                         onerror="this.src='https://images.unsplash.com/photo-1560518883-ce09059eeffa?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=220&ixid=MnwxfDB8MXxyYW5kb218fGhvdXNlJTIwcHJpY2V8ZW58MHx8fHwxNjc3MjM1MzU4&ixlib=rb-4.0.3&q=80&w=400'">
+                    <div class="project-content">
+                        <h3>House Price Prediction</h3>
+                        <p>Built a machine learning model to predict house prices using regression techniques with data preprocessing and feature engineering.</p>
+                        <a href="https://github.com/M-Abdullah368/P-10-HousePricePrediction" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="https://raw.githubusercontent.com/M-Abdullah368/Project-9-ShoeSizePrediction/main/thumbnail.png"
+                         alt="Shoe Size"
+                         class="project-img"
+                         onerror="this.src='https://images.unsplash.com/photo-1460353581641-37baddab0fa2?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=220&ixid=MnwxfDB8MXxyYW5kb218fGJsYWNrJTIwc2hvZXMlMjBjbG9zZSUyMHVwfGVufDB8fHx8MTY3NzIzNTM1OA&ixlib=rb-4.0.3&q=80&w=400'">
+                    <div class="project-content">
+                        <h3>Shoe Size Prediction</h3>
+                        <p>Created a predictive model to determine shoe sizes based on various physical attributes using supervised learning algorithms.</p>
+                        <a href="https://github.com/M-Abdullah368/Project-9-ShoeSizePrediction" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="https://raw.githubusercontent.com/M-Abdullah368/Stock-Prediction-Project/main/thumbnail.png"
+                         alt="Stock Market"
+                         class="project-img"
+                         onerror="this.src='https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?crop=entropy&cs=tinysrgb&fit=crop&fm=jpg&h=220&ixid=MnwxfDB8MXxyYW5kb218fHN0b2NrJTIwbWFya2V0fGVufDB8fHx8MTY3NzIzNTM1OA&ixlib=rb-4.0.3&q=80&w=400'">
+                    <div class="project-content">
+                        <h3>Stock Market Prediction</h3>
+                        <p>Developed a time-series forecasting model to predict stock market trends using ML techniques.</p>
+                        <a href="https://github.com/M-Abdullah368/Stock-Prediction-Project" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="bg-white">
+        <div class="container">
+            <h2>Experience & Education</h2>
+            <div class="experience-education-grid"> <!-- New grid container -->
+                <div class="timeline"> <!-- Education timeline -->
+                    <h3>Education</h3>
+                    <div class="timeline-item">
+                        <h3>BS Computer Science</h3>
+                        <p class="timeline-meta">NUML University | Major: ML | Minor: Data Science | 2024</p>
+                        <p>Focused on AI, predictive modeling, and data-driven problem solving.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>Artificial Intelligence Course</h3>
+                        <p class="timeline-meta">NAVTTC (Ongoing)</p>
+                        <p>Enhancing knowledge in advanced AI concepts and applications.</p>
+                    </div>
+                </div>
+
+                <div class="timeline"> <!-- Experience timeline -->
+                    <h3>Experience</h3>
+                    <div class="timeline-item">
+                        <h3>Diagnosis Agent</h3>
+                        <p class="timeline-meta">Lal Technologies | 2024 - 2025 (6 Months)</p>
+                        <ul>
+                            <li>Handled patients with diverse conditions, accurately entering diagnoses and CPT codes.</li>
+                            <li>Performed data entry for intradermal and skin prick tests.</li>
+                            <li>Audited medical records for accuracy and compliance.</li>
+                            <li>Reviewed clinical documentation to ensure accurate reporting of diagnoses.</li>
+                            <li>Experienced with ICD-10, CPTs, Modifiers, and patient data identification.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">I'm always open to new opportunities and collaborations!</p>
+            <div class="contact-info">
+                <p><i class="fas fa-envelope"></i> muhammadabdullahmb9@gmail.com</p>
+                <p><i class="fab fa-linkedin"></i> linkedin.com/in/muhammad-abdullah-006407239</p>
+                <p><i class="fab fa-github"></i> github.com/M-Abdullah368</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Muhammad Abdullah. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
